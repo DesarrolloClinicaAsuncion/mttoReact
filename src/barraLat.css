@@ -1,0 +1,27 @@
+#barraLateral {
+background-color: hsla(211, 55%, 79%, 0.473);
+width: fit-content;
+height :100vh;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+button {
+ width: 150px;
+ height: 50px;
+ color: white;
+ background-color: #057740;
+ border: none;
+ border-radius:25px ;
+}
+
+button:hover {
+ background-color: #0e3a24;
+ border: solid  white;
+}
+
+button.activo {
+  background-color: #0e3a24;
+  color: #fff;
+}

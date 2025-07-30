@@ -1,0 +1,9 @@
+#containerPadre{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+
+    background-color: rgb(209, 241, 241);
+}
+
+
