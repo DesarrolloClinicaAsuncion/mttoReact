@@ -8,7 +8,7 @@ export default function Login({ onLoginExitoso }) {
     e.preventDefault();
 
     // Aquí va tu llamada al backend para autenticar
-    const res = await fetch('http://localhost:3000/usuarios/login', {
+    const res = await fetch('http://localhost:3000/api/usuarios/login', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ nombre, password })
@@ -55,3 +55,4 @@ export default function Login({ onLoginExitoso }) {
 );
 
 }
+
